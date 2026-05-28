@@ -1,0 +1,79 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e4]:
+      - button "Toggle navigation" [ref=e5] [cursor=pointer]:
+        - generic [ref=e6]: Toggle navigation
+      - link [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img [ref=e11]
+  - heading "Identifícate" [level=1] [ref=e16]
+  - generic [ref=e17]:
+    - link " Entra con Facebook" [ref=e20] [cursor=pointer]:
+      - /url: https://www.musicotec.com/signin/facebook
+      - generic [ref=e21]: 
+      - text: Entra con Facebook
+    - separator [ref=e24]
+    - generic [ref=e25]:
+      - generic [ref=e27]:
+        - textbox "Email" [ref=e29]
+        - textbox "Contraseña" [ref=e31]
+        - generic [ref=e32]:
+          - generic [ref=e34]:
+            - checkbox "Recuérdame" [ref=e35]
+            - text: Recuérdame
+          - link "¿Has olvidado tu contraseña?" [ref=e37] [cursor=pointer]:
+            - /url: https://www.musicotec.com/password/reset
+      - button "Acceder" [ref=e40] [cursor=pointer]
+    - separator [ref=e43]
+    - paragraph [ref=e46]:
+      - text: ¿Sin cuenta?
+      - link "Regístrate" [ref=e47] [cursor=pointer]:
+        - /url: https://www.musicotec.com/signup
+      - text: gratis.
+  - contentinfo [ref=e48]:
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - link [ref=e52] [cursor=pointer]:
+          - /url: /
+          - img [ref=e53]
+        - list [ref=e54]:
+          - listitem [ref=e55]:
+            - link " " [ref=e56] [cursor=pointer]:
+              - /url: https://www.facebook.com/musicotec
+              - generic [ref=e58]: 
+              - generic [ref=e60]: 
+          - listitem [ref=e61]:
+            - link " " [ref=e62] [cursor=pointer]:
+              - /url: https://www.twitter.com/esmusicotec
+              - generic [ref=e64]: 
+              - generic [ref=e66]: 
+      - generic [ref=e69]:
+        - heading "¿Quieres alquilar tu material en Musicotec?" [level=3] [ref=e70]
+        - paragraph [ref=e71]:
+          - text: Contáctanos en
+          - link "info@musicotec.com" [ref=e72] [cursor=pointer]:
+            - /url: mailto:info@musicotec.com
+  - generic [ref=e75]:
+    - paragraph [ref=e76]:
+      - text: © musicotec 2026 -
+      - link "FAQ" [ref=e77] [cursor=pointer]:
+        - /url: /faq/
+      - text: "-"
+      - link "Contacto" [ref=e78] [cursor=pointer]:
+        - /url: /contacto/
+      - text: "-"
+      - link "Términos de uso" [ref=e79] [cursor=pointer]:
+        - /url: /legal/terms.txt
+      - text: "-"
+      - link "Política privacidad" [ref=e80] [cursor=pointer]:
+        - /url: /legal/privacy.txt
+    - paragraph [ref=e81]
+    - generic [ref=e82]:
+      - link "Español" [ref=e83] [cursor=pointer]:
+        - /url: https://www.musicotec.com/
+      - text: "|"
+      - link "English" [ref=e84] [cursor=pointer]:
+        - /url: https://en.musicotec.com/
+    - paragraph
+  - generic "go top" [ref=e89] [cursor=pointer]:
+    - generic [ref=e90]: 

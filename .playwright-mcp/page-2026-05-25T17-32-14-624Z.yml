@@ -1,0 +1,465 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - button "Toggle navigation" [ref=e5] [cursor=pointer]:
+          - generic [ref=e6]: Toggle navigation
+        - link [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img [ref=e11]
+      - text: 
+  - generic [ref=e16]:
+    - heading "Riders" [level=3] [ref=e17]
+    - separator [ref=e18]
+    - link " Nuevo Rider" [ref=e20] [cursor=pointer]:
+      - /url: https://es.musicotec.com/create-technical-rider
+      - generic [ref=e21]: 
+      - text: Nuevo Rider
+    - table [ref=e23]:
+      - rowgroup [ref=e24]:
+        - row "Nombre Rider" [ref=e25]:
+          - columnheader "Nombre Rider" [ref=e26]
+          - columnheader [ref=e27]
+      - rowgroup [ref=e28]:
+        - row "BANDA ZAMAR / 08 setiembre 2020 ✏ Copiar " [ref=e29]:
+          - cell "BANDA ZAMAR / 08 setiembre 2020" [ref=e30]
+          - cell "✏ Copiar " [ref=e31]:
+            - link "✏" [ref=e32] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/736553/edit
+              - generic [ref=e33]: ✏
+            - generic "Copiar" [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 
+            - generic [ref=e37] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 30 setiembre 2020 ✏ Copiar " [ref=e38]:
+          - cell "BANDA ZAMAR / 30 setiembre 2020" [ref=e39]
+          - cell "✏ Copiar " [ref=e40]:
+            - link "✏" [ref=e41] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/738913/edit
+              - generic [ref=e42]: ✏
+            - generic "Copiar" [ref=e43] [cursor=pointer]:
+              - generic [ref=e44]: 
+            - generic [ref=e46] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 07 noviembre 2020 ✏ Copiar " [ref=e47]:
+          - cell "BANDA ZAMAR / 07 noviembre 2020" [ref=e48]
+          - cell "✏ Copiar " [ref=e49]:
+            - link "✏" [ref=e50] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/744017/edit
+              - generic [ref=e51]: ✏
+            - generic "Copiar" [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: 
+            - generic [ref=e55] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 05-06 diciembre 2020 ✏ Copiar " [ref=e56]:
+          - cell "BANDA ZAMAR / 05-06 diciembre 2020" [ref=e57]
+          - cell "✏ Copiar " [ref=e58]:
+            - link "✏" [ref=e59] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/748711/edit
+              - generic [ref=e60]: ✏
+            - generic "Copiar" [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: 
+            - generic [ref=e64] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 09-10 enero 2021 ✏ Copiar " [ref=e65]:
+          - cell "BANDA ZAMAR / 09-10 enero 2021" [ref=e66]
+          - cell "✏ Copiar " [ref=e67]:
+            - link "✏" [ref=e68] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/752457/edit
+              - generic [ref=e69]: ✏
+            - generic "Copiar" [ref=e70] [cursor=pointer]:
+              - generic [ref=e71]: 
+            - generic [ref=e73] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 06-07 febrero 2021 ✏ Copiar " [ref=e74]:
+          - cell "BANDA ZAMAR / 06-07 febrero 2021" [ref=e75]
+          - cell "✏ Copiar " [ref=e76]:
+            - link "✏" [ref=e77] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/756184/edit
+              - generic [ref=e78]: ✏
+            - generic "Copiar" [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: 
+            - generic [ref=e82] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 06-07 Marzo 2021 ✏ Copiar " [ref=e83]:
+          - cell "BANDA ZAMAR / 06-07 Marzo 2021" [ref=e84]
+          - cell "✏ Copiar " [ref=e85]:
+            - link "✏" [ref=e86] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/759057/edit
+              - generic [ref=e87]: ✏
+            - generic "Copiar" [ref=e88] [cursor=pointer]:
+              - generic [ref=e89]: 
+            - generic [ref=e91] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 19 Marzo 2021 / CUMBRE ✏ Copiar " [ref=e92]:
+          - cell "BANDA ZAMAR / 19 Marzo 2021 / CUMBRE" [ref=e93]
+          - cell "✏ Copiar " [ref=e94]:
+            - link "✏" [ref=e95] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/761566/edit
+              - generic [ref=e96]: ✏
+            - generic "Copiar" [ref=e97] [cursor=pointer]:
+              - generic [ref=e98]: 
+            - generic [ref=e100] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 03 y 04 de Marzo 2021 ✏ Copiar " [ref=e101]:
+          - cell "BANDA ZAMAR / 03 y 04 de Marzo 2021" [ref=e102]
+          - cell "✏ Copiar " [ref=e103]:
+            - link "✏" [ref=e104] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/763181/edit
+              - generic [ref=e105]: ✏
+            - generic "Copiar" [ref=e106] [cursor=pointer]:
+              - generic [ref=e107]: 
+            - generic [ref=e109] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 05-06 Junio 2021 ✏ Copiar " [ref=e110]:
+          - cell "BANDA ZAMAR / 05-06 Junio 2021" [ref=e111]
+          - cell "✏ Copiar " [ref=e112]:
+            - link "✏" [ref=e113] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/773455/edit
+              - generic [ref=e114]: ✏
+            - generic "Copiar" [ref=e115] [cursor=pointer]:
+              - generic [ref=e116]: 
+            - generic [ref=e118] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 03-04 Julio 2021 ✏ Copiar " [ref=e119]:
+          - cell "BANDA ZAMAR / 03-04 Julio 2021" [ref=e120]
+          - cell "✏ Copiar " [ref=e121]:
+            - link "✏" [ref=e122] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/778304/edit
+              - generic [ref=e123]: ✏
+            - generic "Copiar" [ref=e124] [cursor=pointer]:
+              - generic [ref=e125]: 
+            - generic [ref=e127] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 08-09 Agosto 2021 ✏ Copiar " [ref=e128]:
+          - cell "BANDA ZAMAR / 08-09 Agosto 2021" [ref=e129]
+          - cell "✏ Copiar " [ref=e130]:
+            - link "✏" [ref=e131] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/784078/edit
+              - generic [ref=e132]: ✏
+            - generic "Copiar" [ref=e133] [cursor=pointer]:
+              - generic [ref=e134]: 
+            - generic [ref=e136] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 04-05 Setiembre 2021 ✏ Copiar " [ref=e137]:
+          - cell "BANDA ZAMAR / 04-05 Setiembre 2021" [ref=e138]
+          - cell "✏ Copiar " [ref=e139]:
+            - link "✏" [ref=e140] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/788524/edit
+              - generic [ref=e141]: ✏
+            - generic "Copiar" [ref=e142] [cursor=pointer]:
+              - generic [ref=e143]: 
+            - generic [ref=e145] [cursor=pointer]: 
+        - row "BANDA ZAMAR / 09-10 Octubre 2021 ✏ Copiar " [ref=e146]:
+          - cell "BANDA ZAMAR / 09-10 Octubre 2021" [ref=e147]
+          - cell "✏ Copiar " [ref=e148]:
+            - link "✏" [ref=e149] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/796485/edit
+              - generic [ref=e150]: ✏
+            - generic "Copiar" [ref=e151] [cursor=pointer]:
+              - generic [ref=e152]: 
+            - generic [ref=e154] [cursor=pointer]: 
+        - row "BANDA 06-07 Noviembre 2021 ✏ Copiar " [ref=e155]:
+          - cell "BANDA 06-07 Noviembre 2021" [ref=e156]
+          - cell "✏ Copiar " [ref=e157]:
+            - link "✏" [ref=e158] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/802657/edit
+              - generic [ref=e159]: ✏
+            - generic "Copiar" [ref=e160] [cursor=pointer]:
+              - generic [ref=e161]: 
+            - generic [ref=e163] [cursor=pointer]: 
+        - row "BANDA 08-09 Enero 2022 ✏ Copiar " [ref=e164]:
+          - cell "BANDA 08-09 Enero 2022" [ref=e165]
+          - cell "✏ Copiar " [ref=e166]:
+            - link "✏" [ref=e167] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/816625/edit
+              - generic [ref=e168]: ✏
+            - generic "Copiar" [ref=e169] [cursor=pointer]:
+              - generic [ref=e170]: 
+            - generic [ref=e172] [cursor=pointer]: 
+        - row "BANDA 13 y 14 Agosto 2022 ✏ Copiar " [ref=e173]:
+          - cell "BANDA 13 y 14 Agosto 2022" [ref=e174]
+          - cell "✏ Copiar " [ref=e175]:
+            - link "✏" [ref=e176] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/868320/edit
+              - generic [ref=e177]: ✏
+            - generic "Copiar" [ref=e178] [cursor=pointer]:
+              - generic [ref=e179]: 
+            - generic [ref=e181] [cursor=pointer]: 
+        - row "BANDA 3 y 4 Setiembre 2022 ✏ Copiar " [ref=e182]:
+          - cell "BANDA 3 y 4 Setiembre 2022" [ref=e183]
+          - cell "✏ Copiar " [ref=e184]:
+            - link "✏" [ref=e185] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/873551/edit
+              - generic [ref=e186]: ✏
+            - generic "Copiar" [ref=e187] [cursor=pointer]:
+              - generic [ref=e188]: 
+            - generic [ref=e190] [cursor=pointer]: 
+        - row "BANDA 22 y 23 Octubre 2022 ✏ Copiar " [ref=e191]:
+          - cell "BANDA 22 y 23 Octubre 2022" [ref=e192]
+          - cell "✏ Copiar " [ref=e193]:
+            - link "✏" [ref=e194] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/885788/edit
+              - generic [ref=e195]: ✏
+            - generic "Copiar" [ref=e196] [cursor=pointer]:
+              - generic [ref=e197]: 
+            - generic [ref=e199] [cursor=pointer]: 
+        - row "BANDA 19 y 20 Noviembre 2022 ✏ Copiar " [ref=e200]:
+          - cell "BANDA 19 y 20 Noviembre 2022" [ref=e201]
+          - cell "✏ Copiar " [ref=e202]:
+            - link "✏" [ref=e203] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/893472/edit
+              - generic [ref=e204]: ✏
+            - generic "Copiar" [ref=e205] [cursor=pointer]:
+              - generic [ref=e206]: 
+            - generic [ref=e208] [cursor=pointer]: 
+        - row "BANDA 10 y 11 Noviembre 2022 ✏ Copiar " [ref=e209]:
+          - cell "BANDA 10 y 11 Noviembre 2022" [ref=e210]
+          - cell "✏ Copiar " [ref=e211]:
+            - link "✏" [ref=e212] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/899179/edit
+              - generic [ref=e213]: ✏
+            - generic "Copiar" [ref=e214] [cursor=pointer]:
+              - generic [ref=e215]: 
+            - generic [ref=e217] [cursor=pointer]: 
+        - row "BANDA 24 Diciembre 2022 ✏ Copiar " [ref=e218]:
+          - cell "BANDA 24 Diciembre 2022" [ref=e219]
+          - cell "✏ Copiar " [ref=e220]:
+            - link "✏" [ref=e221] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/902285/edit
+              - generic [ref=e222]: ✏
+            - generic "Copiar" [ref=e223] [cursor=pointer]:
+              - generic [ref=e224]: 
+            - generic [ref=e226] [cursor=pointer]: 
+        - row "BANDA 25 y 26 Febrero 2023 ✏ Copiar " [ref=e227]:
+          - cell "BANDA 25 y 26 Febrero 2023" [ref=e228]
+          - cell "✏ Copiar " [ref=e229]:
+            - link "✏" [ref=e230] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/915454/edit
+              - generic [ref=e231]: ✏
+            - generic "Copiar" [ref=e232] [cursor=pointer]:
+              - generic [ref=e233]: 
+            - generic [ref=e235] [cursor=pointer]: 
+        - row "BANDA 25 y 26 Marzo 2023 ✏ Copiar " [ref=e236]:
+          - cell "BANDA 25 y 26 Marzo 2023" [ref=e237]
+          - cell "✏ Copiar " [ref=e238]:
+            - link "✏" [ref=e239] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/923196/edit
+              - generic [ref=e240]: ✏
+            - generic "Copiar" [ref=e241] [cursor=pointer]:
+              - generic [ref=e242]: 
+            - generic [ref=e244] [cursor=pointer]: 
+        - row "BANDA 29 y 30 de Abril ✏ Copiar " [ref=e245]:
+          - cell "BANDA 29 y 30 de Abril" [ref=e246]
+          - cell "✏ Copiar " [ref=e247]:
+            - link "✏" [ref=e248] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/931655/edit
+              - generic [ref=e249]: ✏
+            - generic "Copiar" [ref=e250] [cursor=pointer]:
+              - generic [ref=e251]: 
+            - generic [ref=e253] [cursor=pointer]: 
+        - row "BANDA 27 y 28 de Mayo 2023 ✏ Copiar " [ref=e254]:
+          - cell "BANDA 27 y 28 de Mayo 2023" [ref=e255]
+          - cell "✏ Copiar " [ref=e256]:
+            - link "✏" [ref=e257] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/940008/edit
+              - generic [ref=e258]: ✏
+            - generic "Copiar" [ref=e259] [cursor=pointer]:
+              - generic [ref=e260]: 
+            - generic [ref=e262] [cursor=pointer]: 
+        - row "BANDA 24 y 25 de Junio 2023 ✏ Copiar " [ref=e263]:
+          - cell "BANDA 24 y 25 de Junio 2023" [ref=e264]
+          - cell "✏ Copiar " [ref=e265]:
+            - link "✏" [ref=e266] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/947599/edit
+              - generic [ref=e267]: ✏
+            - generic "Copiar" [ref=e268] [cursor=pointer]:
+              - generic [ref=e269]: 
+            - generic [ref=e271] [cursor=pointer]: 
+        - row "BANDA 29 y 30 de Junio 2023 ✏ Copiar " [ref=e272]:
+          - cell "BANDA 29 y 30 de Junio 2023" [ref=e273]
+          - cell "✏ Copiar " [ref=e274]:
+            - link "✏" [ref=e275] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/955492/edit
+              - generic [ref=e276]: ✏
+            - generic "Copiar" [ref=e277] [cursor=pointer]:
+              - generic [ref=e278]: 
+            - generic [ref=e280] [cursor=pointer]: 
+        - row "BANDA 5 y 6 de Agosto 2023 ✏ Copiar " [ref=e281]:
+          - cell "BANDA 5 y 6 de Agosto 2023" [ref=e282]
+          - cell "✏ Copiar " [ref=e283]:
+            - link "✏" [ref=e284] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/957269/edit
+              - generic [ref=e285]: ✏
+            - generic "Copiar" [ref=e286] [cursor=pointer]:
+              - generic [ref=e287]: 
+            - generic [ref=e289] [cursor=pointer]: 
+        - row "BANDA 9 y 10 de Setiembre 2023 ✏ Copiar " [ref=e290]:
+          - cell "BANDA 9 y 10 de Setiembre 2023" [ref=e291]
+          - cell "✏ Copiar " [ref=e292]:
+            - link "✏" [ref=e293] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/964746/edit
+              - generic [ref=e294]: ✏
+            - generic "Copiar" [ref=e295] [cursor=pointer]:
+              - generic [ref=e296]: 
+            - generic [ref=e298] [cursor=pointer]: 
+        - row "BANDA 25 y 26 de Noviembre 2023 ✏ Copiar " [ref=e299]:
+          - cell "BANDA 25 y 26 de Noviembre 2023" [ref=e300]
+          - cell "✏ Copiar " [ref=e301]:
+            - link "✏" [ref=e302] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/984195/edit
+              - generic [ref=e303]: ✏
+            - generic "Copiar" [ref=e304] [cursor=pointer]:
+              - generic [ref=e305]: 
+            - generic [ref=e307] [cursor=pointer]: 
+        - row "BANDA 09 y 10 de Marzo 2024 ✏ Copiar " [ref=e308]:
+          - cell "BANDA 09 y 10 de Marzo 2024" [ref=e309]
+          - cell "✏ Copiar " [ref=e310]:
+            - link "✏" [ref=e311] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1007334/edit
+              - generic [ref=e312]: ✏
+            - generic "Copiar" [ref=e313] [cursor=pointer]:
+              - generic [ref=e314]: 
+            - generic [ref=e316] [cursor=pointer]: 
+        - row "BANDA 05 y 06 de Abril 2024 ✏ Copiar " [ref=e317]:
+          - cell "BANDA 05 y 06 de Abril 2024" [ref=e318]
+          - cell "✏ Copiar " [ref=e319]:
+            - link "✏" [ref=e320] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1013787/edit
+              - generic [ref=e321]: ✏
+            - generic "Copiar" [ref=e322] [cursor=pointer]:
+              - generic [ref=e323]: 
+            - generic [ref=e325] [cursor=pointer]: 
+        - row "BANDA 04 y 05 de Mayo 2024 ✏ Copiar " [ref=e326]:
+          - cell "BANDA 04 y 05 de Mayo 2024" [ref=e327]
+          - cell "✏ Copiar " [ref=e328]:
+            - link "✏" [ref=e329] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1022780/edit
+              - generic [ref=e330]: ✏
+            - generic "Copiar" [ref=e331] [cursor=pointer]:
+              - generic [ref=e332]: 
+            - generic [ref=e334] [cursor=pointer]: 
+        - row "BANDA 01 y 02 de Junio 2024 ✏ Copiar " [ref=e335]:
+          - cell "BANDA 01 y 02 de Junio 2024" [ref=e336]
+          - cell "✏ Copiar " [ref=e337]:
+            - link "✏" [ref=e338] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1032116/edit
+              - generic [ref=e339]: ✏
+            - generic "Copiar" [ref=e340] [cursor=pointer]:
+              - generic [ref=e341]: 
+            - generic [ref=e343] [cursor=pointer]: 
+        - row "BANDA 06 y 07 de Julio 2024 ✏ Copiar " [ref=e344]:
+          - cell "BANDA 06 y 07 de Julio 2024" [ref=e345]
+          - cell "✏ Copiar " [ref=e346]:
+            - link "✏" [ref=e347] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1042426/edit
+              - generic [ref=e348]: ✏
+            - generic "Copiar" [ref=e349] [cursor=pointer]:
+              - generic [ref=e350]: 
+            - generic [ref=e352] [cursor=pointer]: 
+        - row "BANDA 03 y 04 de Agosto 2024 ✏ Copiar " [ref=e353]:
+          - cell "BANDA 03 y 04 de Agosto 2024" [ref=e354]
+          - cell "✏ Copiar " [ref=e355]:
+            - link "✏" [ref=e356] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1048483/edit
+              - generic [ref=e357]: ✏
+            - generic "Copiar" [ref=e358] [cursor=pointer]:
+              - generic [ref=e359]: 
+            - generic [ref=e361] [cursor=pointer]: 
+        - row "BANDA 07 y 08 de Setiembre 2024 ✏ Copiar " [ref=e362]:
+          - cell "BANDA 07 y 08 de Setiembre 2024" [ref=e363]
+          - cell "✏ Copiar " [ref=e364]:
+            - link "✏" [ref=e365] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1055441/edit
+              - generic [ref=e366]: ✏
+            - generic "Copiar" [ref=e367] [cursor=pointer]:
+              - generic [ref=e368]: 
+            - generic [ref=e370] [cursor=pointer]: 
+        - row "BANDA 02 y 03 de Noviembre 2024 ✏ Copiar " [ref=e371]:
+          - cell "BANDA 02 y 03 de Noviembre 2024" [ref=e372]
+          - cell "✏ Copiar " [ref=e373]:
+            - link "✏" [ref=e374] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1070914/edit
+              - generic [ref=e375]: ✏
+            - generic "Copiar" [ref=e376] [cursor=pointer]:
+              - generic [ref=e377]: 
+            - generic [ref=e379] [cursor=pointer]: 
+        - row "✏ Copiar " [ref=e380]:
+          - cell [ref=e381]
+          - cell "✏ Copiar " [ref=e382]:
+            - link "✏" [ref=e383] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1172373/edit
+              - generic [ref=e384]: ✏
+            - generic "Copiar" [ref=e385] [cursor=pointer]:
+              - generic [ref=e386]: 
+            - generic [ref=e388] [cursor=pointer]: 
+        - row "✏ Copiar " [ref=e389]:
+          - cell [ref=e390]
+          - cell "✏ Copiar " [ref=e391]:
+            - link "✏" [ref=e392] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1172374/edit
+              - generic [ref=e393]: ✏
+            - generic "Copiar" [ref=e394] [cursor=pointer]:
+              - generic [ref=e395]: 
+            - generic [ref=e397] [cursor=pointer]: 
+        - row "✏ Copiar " [ref=e398]:
+          - cell [ref=e399]
+          - cell "✏ Copiar " [ref=e400]:
+            - link "✏" [ref=e401] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1172824/edit
+              - generic [ref=e402]: ✏
+            - generic "Copiar" [ref=e403] [cursor=pointer]:
+              - generic [ref=e404]: 
+            - generic [ref=e406] [cursor=pointer]: 
+        - row "✏ Copiar " [ref=e407]:
+          - cell [ref=e408]
+          - cell "✏ Copiar " [ref=e409]:
+            - link "✏" [ref=e410] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1172826/edit
+              - generic [ref=e411]: ✏
+            - generic "Copiar" [ref=e412] [cursor=pointer]:
+              - generic [ref=e413]: 
+            - generic [ref=e415] [cursor=pointer]: 
+  - contentinfo [ref=e416]:
+    - generic [ref=e418]:
+      - generic [ref=e419]:
+        - link [ref=e420] [cursor=pointer]:
+          - /url: /
+          - img [ref=e421]
+        - list [ref=e422]:
+          - listitem [ref=e423]:
+            - link " " [ref=e424] [cursor=pointer]:
+              - /url: https://www.facebook.com/musicotec
+              - generic [ref=e426]: 
+              - generic [ref=e428]: 
+          - listitem [ref=e429]:
+            - link " " [ref=e430] [cursor=pointer]:
+              - /url: https://www.twitter.com/esmusicotec
+              - generic [ref=e432]: 
+              - generic [ref=e434]: 
+      - generic [ref=e437]:
+        - heading "¿Quieres alquilar tu material en Musicotec?" [level=3] [ref=e438]
+        - paragraph [ref=e439]:
+          - text: Contáctanos en
+          - link "info@musicotec.com" [ref=e440] [cursor=pointer]:
+            - /url: mailto:info@musicotec.com
+  - generic [ref=e443]:
+    - paragraph [ref=e444]:
+      - text: © musicotec 2026 -
+      - link "FAQ" [ref=e445] [cursor=pointer]:
+        - /url: /faq/
+      - text: "-"
+      - link "Contacto" [ref=e446] [cursor=pointer]:
+        - /url: /contacto/
+      - text: "-"
+      - link "Términos de uso" [ref=e447] [cursor=pointer]:
+        - /url: /legal/terms.txt
+      - text: "-"
+      - link "Política privacidad" [ref=e448] [cursor=pointer]:
+        - /url: /legal/privacy.txt
+    - paragraph [ref=e449]
+    - generic [ref=e450]:
+      - link "Español" [ref=e451] [cursor=pointer]:
+        - /url: https://www.musicotec.com/
+      - text: "|"
+      - link "English" [ref=e452] [cursor=pointer]:
+        - /url: https://en.musicotec.com/
+    - paragraph
+  - generic [ref=e453]:
+    - text: Utilizamos cookies para asegurar que tienes la mejor experiencia en nuestra web. Utilizando el sitio web, muestras tu conformidad con nuestra
+    - link "política de cookies" [ref=e454] [cursor=pointer]:
+      - /url: https://es.musicotec.com/privacy/cookie-policy
+    - text: .
+    - link "Saber más" [ref=e455] [cursor=pointer]:
+      - /url: https://es.musicotec.com/privacy-policy
+    - button "OK" [ref=e456] [cursor=pointer]
+  - generic "go top" [ref=e457] [cursor=pointer]:
+    - generic [ref=e458]: 

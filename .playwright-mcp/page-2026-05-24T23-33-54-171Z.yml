@@ -1,0 +1,338 @@
+- generic [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - link "Acerca de" [ref=e10] [cursor=pointer]:
+            - /url: /acerca/
+        - listitem [ref=e11]:
+          - link "Christian Otarola" [ref=e12] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e13]
+            - text: Christian Otarola
+          - text: 
+  - generic [ref=e20]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - link "Batería y percusión" [expanded] [active] [ref=e24] [cursor=pointer]:
+          - /url: "#collapsedrums-and-percussion"
+          - generic [ref=e25]: Batería y percusión
+        - generic [ref=e163]:
+          - generic:
+            - generic "Bombo" [ref=e164] [cursor=pointer]:
+              - img [ref=e165]
+              - text:  
+            - generic "Caja" [ref=e166] [cursor=pointer]:
+              - img [ref=e167]
+              - text:  
+            - generic "Hi-hat" [ref=e168] [cursor=pointer]:
+              - img [ref=e169]
+              - text:  
+            - generic "Tom" [ref=e170] [cursor=pointer]:
+              - img [ref=e171]
+              - text:  
+            - generic "Goliat (floor tom)" [ref=e172] [cursor=pointer]:
+              - img [ref=e173]
+              - text:  
+            - generic "Ride" [ref=e174] [cursor=pointer]:
+              - img [ref=e175]
+              - text:  
+            - generic "Crash" [ref=e176] [cursor=pointer]:
+              - img [ref=e177]
+              - text:  
+            - generic "Splash" [ref=e178] [cursor=pointer]:
+              - img [ref=e179]
+              - text:  
+            - generic "OHR" [ref=e180] [cursor=pointer]:
+              - img [ref=e181]
+              - text:  
+            - generic "OHL" [ref=e182] [cursor=pointer]:
+              - img [ref=e183]
+              - text:  
+            - generic "Bateria Eléctronica (completa)" [ref=e184] [cursor=pointer]:
+              - img [ref=e185]
+              - text:  
+            - generic "Bateria Eléctronica (una pieza)" [ref=e186] [cursor=pointer]:
+              - img [ref=e187]
+              - text:  
+            - generic "Cabasa" [ref=e188] [cursor=pointer]:
+              - img [ref=e189]
+              - text:  
+            - generic "Claves" [ref=e190] [cursor=pointer]:
+              - img [ref=e191]
+              - text:  
+            - generic "Timbales" [ref=e192] [cursor=pointer]:
+              - img [ref=e193]
+              - text:  
+            - generic "Cencerro" [ref=e194] [cursor=pointer]:
+              - img [ref=e195]
+              - text:  
+            - generic "Bongos" [ref=e196] [cursor=pointer]:
+              - img [ref=e197]
+              - text:  
+            - generic "Conga" [ref=e198] [cursor=pointer]:
+              - img [ref=e199]
+              - text:  
+            - generic "Congas" [ref=e200] [cursor=pointer]:
+              - img [ref=e201]
+              - text:  
+            - generic "Tambora" [ref=e202] [cursor=pointer]:
+              - img [ref=e203]
+              - text:  
+            - generic "Cencerros (3)" [ref=e204] [cursor=pointer]:
+              - img [ref=e205]
+              - text:  
+            - generic "Darbuka" [ref=e206] [cursor=pointer]:
+              - img [ref=e207]
+              - text:  
+            - generic "Djembe" [ref=e208] [cursor=pointer]:
+              - img [ref=e209]
+              - text:  
+            - generic "Cajón" [ref=e210] [cursor=pointer]:
+              - img [ref=e211]
+              - text:  
+            - generic "Guiro" [ref=e212] [cursor=pointer]:
+              - img [ref=e213]
+              - text:  
+            - generic "Pandero" [ref=e214] [cursor=pointer]:
+              - img [ref=e215]
+              - text:  
+            - generic "Cortinas" [ref=e216] [cursor=pointer]:
+              - img [ref=e217]
+              - text:  
+            - generic "Suelo acústico (1.22*.44)" [ref=e218] [cursor=pointer]:
+              - img [ref=e219]
+              - text:  
+            - generic "bateria_custom" [ref=e220] [cursor=pointer]:
+              - img [ref=e221]
+              - text:  
+            - generic "Daff" [ref=e222] [cursor=pointer]:
+              - img [ref=e223]
+              - text:  
+            - generic "Mazhar" [ref=e224] [cursor=pointer]:
+              - img [ref=e225]
+              - text:  
+      - generic [ref=e26]:
+        - link "Instrumentos de cuerdas" [ref=e27] [cursor=pointer]:
+          - /url: "#collapsestring-instruments"
+          - generic [ref=e28]: Instrumentos de cuerdas
+        - text:                                    
+      - generic [ref=e66]:
+        - link "Piano, teclas, DJ,..." [ref=e67] [cursor=pointer]:
+          - /url: "#collapsepiano-keyboards-dj"
+          - generic [ref=e68]: Piano, teclas, DJ,...
+        - text:                                          
+      - generic [ref=e69]:
+        - link "Instrumentos de viento" [ref=e70] [cursor=pointer]:
+          - /url: "#collapsewind-instruments"
+          - generic [ref=e71]: Instrumentos de viento
+        - text:                    
+      - generic [ref=e72]:
+        - link "Voces" [ref=e73] [cursor=pointer]:
+          - /url: "#collapsevocals"
+          - generic [ref=e74]: Voces
+        - text:  
+      - generic [ref=e75]:
+        - link "Monitores, Ampli., DI, Sillas, Atril etc" [ref=e76] [cursor=pointer]:
+          - /url: "#collapsemonitors-amplifiers-di-chairs-etc"
+          - generic [ref=e77]: Monitores, Ampli., DI, Sillas, Atril etc
+        - text:                                          
+    - generic [ref=e78]:
+      - generic [ref=e226] [cursor=pointer]:
+        - img [ref=e227]
+        - text:  
+        - tooltip "Bombo Shure Beta52  Sumar micrófono al instrumento Guardar y Cerrar" [ref=e228]:
+          - heading "Bombo" [level=3] [ref=e230]
+          - generic [ref=e232]:
+            - textbox "Nombre" [ref=e235]
+            - separator [ref=e236]
+            - generic [ref=e237]:
+              - textbox "Left, Right, ..." [ref=e238]
+              - combobox [ref=e239]:
+                - option "Otro (especificar)"
+                - option "DI - Línea"
+                - option "Phono"
+                - option "AKG C1000"
+                - option "AKG C451"
+                - option "AKG C414"
+                - option "AKG C430"
+                - option "AKG C518-M"
+                - option "AKG D112"
+                - option "AKG D12-E"
+                - option "Audio Technica M350"
+                - option "Audix D6"
+                - option "Audix i5"
+                - option "Beyerdynamic M201-TG"
+                - option "Beyerdynamic TG D57C"
+                - option "DPA 4099-B"
+                - option "DPA 4099-C"
+                - option "DPA 4099-D"
+                - option "DPA 4099-G"
+                - option "DPA 4099-P"
+                - option "DPA 4099-S"
+                - option "DPA 4099-T"
+                - option "DPA 4099-U"
+                - option "DPA 4099-V"
+                - option "Electro Voice PL80-A"
+                - option "Electro Voice RE20"
+                - option "Neumann KM184"
+                - option "Oktava MK12"
+                - option "Rode NT2-A"
+                - option "Rode NT5"
+                - option "Sennheiser E604"
+                - option "Sennheiser E906"
+                - option "Sennheiser MD421"
+                - option "Sennheiser MD421-II"
+                - option "Sennheiser MD441"
+                - option "Shure Beta52" [selected]
+                - option "Shure Beta58"
+                - option "Shure Beta98"
+                - option "Shure Beta98-AMP"
+                - option "Shure SM27"
+                - option "Shure SM57"
+                - option "Shure SM58"
+                - option "Shure SM81"
+                - option "Shure SM91"
+                - option "Shure SM137"
+              - textbox "Efectos (opcional)" [ref=e240]
+              - link "" [ref=e242]:
+                - /url: "#"
+                - generic [ref=e243]: 
+              - separator [ref=e244]
+              - generic [ref=e246]: Sumar micrófono al instrumento
+            - textbox "Comentarios" [ref=e248]
+            - button "Guardar y Cerrar" [ref=e250]
+      - generic [ref=e82]:
+        - textbox "Nombre Rider" [ref=e85]
+        - generic [ref=e86]:
+          - textbox "Ancho Escenario" [ref=e87]
+          - textbox "Alto Escenario" [ref=e88]
+          - generic [ref=e251]:
+            - generic [ref=e252] [cursor=pointer]:
+              - generic [ref=e253]: 
+              - text: Guardar
+            - link "Imprimir" [ref=e254] [cursor=pointer]:
+              - /url: https://es.musicotec.com/u/riders/1172824/print
+              - generic [ref=e255]: 
+            - link "Guardar PDF" [ref=e256] [cursor=pointer]:
+              - /url: /u/riders/1172824/pdf/
+              - generic [ref=e257]: 
+            - link "Enlace público" [ref=e258] [cursor=pointer]:
+              - /url: https://es.musicotec.com/riders/1172824
+              - generic [ref=e259]: 
+      - generic [ref=e89]:
+        - separator [ref=e90]
+        - paragraph [ref=e91]:
+          - text: ¿Estás organizando un concierto?
+          - link "Haz clic aquí" [ref=e92] [cursor=pointer]:
+            - /url: https://nobaventures.typeform.com/to/ni9DMr?rider=1172824&pdf=0
+          - text: para obtener un presupuesto basado en tu rider técnico.
+  - generic [ref=e265]:
+    - heading "Lista de Canales" [level=2] [ref=e266]
+    - separator [ref=e267]
+    - table [ref=e268]:
+      - rowgroup [ref=e269]:
+        - row "# Instrumento Micrófono Efectos (opcional) Artista Comentarios" [ref=e270]:
+          - columnheader [ref=e271]
+          - columnheader "#" [ref=e272]
+          - columnheader "Instrumento" [ref=e273]
+          - columnheader "Micrófono" [ref=e274]
+          - columnheader "Efectos (opcional)" [ref=e275]
+          - columnheader "Artista" [ref=e276]
+          - columnheader "Comentarios" [ref=e277]
+          - columnheader [ref=e278]
+      - rowgroup [ref=e279]:
+        - row "#1 Bombo Shure Beta52  " [ref=e280]:
+          - cell [ref=e281]
+          - cell "#1" [ref=e282]:
+            - generic [ref=e283]: "#1"
+          - cell "Bombo" [ref=e284]
+          - cell "Shure Beta52" [ref=e285]
+          - cell [ref=e286]
+          - cell [ref=e287]
+          - cell [ref=e288]
+          - cell " " [ref=e289]:
+            - generic [ref=e291] [cursor=pointer]: 
+            - generic [ref=e293] [cursor=pointer]: 
+  - generic [ref=e96]:
+    - heading "Otra información" [level=2] [ref=e97]
+    - separator [ref=e98]
+    - generic [ref=e99]:
+      - generic [ref=e101]:
+        - generic [ref=e102]:
+          - button "Bold" [ref=e103] [cursor=pointer]
+          - button "Italic" [ref=e104] [cursor=pointer]
+          - button "Strikethrough" [ref=e105] [cursor=pointer]
+          - button "Link" [ref=e106] [cursor=pointer]
+        - generic [ref=e107]:
+          - button "Heading" [ref=e108] [cursor=pointer]
+          - button "Quote" [ref=e109] [cursor=pointer]
+          - button "Code" [ref=e110] [cursor=pointer]
+          - button "Bullets" [ref=e111] [cursor=pointer]
+          - button "Numbers" [ref=e112] [cursor=pointer]
+          - button "Decrease Level" [ref=e113] [cursor=pointer]
+          - button "Increase Level" [ref=e114] [cursor=pointer]
+        - generic [ref=e116]:
+          - button "Undo" [ref=e117] [cursor=pointer]
+          - button "Redo" [ref=e118] [cursor=pointer]
+      - textbox [ref=e119]:
+        - /placeholder: Info de PA, Hospitalidad, filias, fobias, etc.
+        - text: Info de PA, Hospitalidad, filias, fobias, etc.
+  - contentinfo [ref=e120]:
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - link [ref=e124] [cursor=pointer]:
+          - /url: /
+          - img [ref=e125]
+        - list [ref=e126]:
+          - listitem [ref=e127]:
+            - link " " [ref=e128] [cursor=pointer]:
+              - /url: https://www.facebook.com/musicotec
+              - generic [ref=e130]: 
+              - generic [ref=e132]: 
+          - listitem [ref=e133]:
+            - link " " [ref=e134] [cursor=pointer]:
+              - /url: https://www.twitter.com/esmusicotec
+              - generic [ref=e136]: 
+              - generic [ref=e138]: 
+      - generic [ref=e141]:
+        - heading "¿Quieres alquilar tu material en Musicotec?" [level=3] [ref=e142]
+        - paragraph [ref=e143]:
+          - text: Contáctanos en
+          - link "info@musicotec.com" [ref=e144] [cursor=pointer]:
+            - /url: mailto:info@musicotec.com
+  - generic [ref=e147]:
+    - paragraph [ref=e148]:
+      - text: © musicotec 2026 -
+      - link "FAQ" [ref=e149] [cursor=pointer]:
+        - /url: /faq/
+      - text: "-"
+      - link "Contacto" [ref=e150] [cursor=pointer]:
+        - /url: /contacto/
+      - text: "-"
+      - link "Términos de uso" [ref=e151] [cursor=pointer]:
+        - /url: /legal/terms.txt
+      - text: "-"
+      - link "Política privacidad" [ref=e152] [cursor=pointer]:
+        - /url: /legal/privacy.txt
+    - paragraph [ref=e153]
+    - generic [ref=e154]:
+      - link "Español" [ref=e155] [cursor=pointer]:
+        - /url: https://www.musicotec.com/
+      - text: "|"
+      - link "English" [ref=e156] [cursor=pointer]:
+        - /url: https://en.musicotec.com/
+    - paragraph
+  - generic [ref=e157]:
+    - text: Utilizamos cookies para asegurar que tienes la mejor experiencia en nuestra web. Utilizando el sitio web, muestras tu conformidad con nuestra
+    - link "política de cookies" [ref=e158] [cursor=pointer]:
+      - /url: https://es.musicotec.com/privacy/cookie-policy
+    - text: .
+    - link "Saber más" [ref=e159] [cursor=pointer]:
+      - /url: https://es.musicotec.com/privacy-policy
+    - button "OK" [ref=e160] [cursor=pointer]
+  - generic "go top" [ref=e161] [cursor=pointer]:
+    - generic [ref=e162]: 
